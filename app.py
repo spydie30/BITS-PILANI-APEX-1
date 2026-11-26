@@ -1,6 +1,7 @@
 """
-N3 Learner Segmentation Dashboard — 2025EM1300232
-====================================================
+BITS Pilani Digital MSc Trimester 2 Apex Project
+Submission by: Anaadi Dubey (2025EM1300232)
+
 Interactive companion to Final_Notebook.ipynb (OULAD, module EEE).
 Run:  pip install -r requirements.txt   then   streamlit run app.py
 Data: OULAD_EEE.xlsx in this folder or its parent folder, or the seven original
@@ -424,7 +425,9 @@ is_default = (
 # ------------------------------------------------------------------ header
 st.markdown(
     f"""<div class="hero"><h1>🎓 Who needs what support, and when?</h1>
-<p>Learner segmentation for module EEE of the Open University. Students are grouped by how they engage and perform
+<p><b>Anaadi Dubey (2025EM1300232)</b><br>
+BITS Pilani Digital MSc Trimester 2 Apex Project Submission<br><br>
+Learner segmentation for module EEE of the Open University. Students are grouped by how they engage and perform
 in the first {week} weeks; the model is built on the 2013J and 2014B cohorts and tested on the unseen 2014J cohort
 ({len(H):,} students). Final results were never used to build the groups.</p></div>""",
     unsafe_allow_html=True,
@@ -1048,6 +1051,6 @@ with tabs[6]:
             st.info("No activity before the decision point, so this student is placed in the rule-based 'Not started' group.")
 
 st.markdown(
-    '<p class="note">Built from the same pipeline as Final_Notebook.ipynb. Kuzilek, J., Hlosta, M., & Zdrahal, Z. (2017). Open University Learning Analytics dataset. Scientific Data, 4, 170171.</p>',
+    '<p class="note">Built from the same pipeline as Final_Notebook.ipynb as submitted by Anaadi Dubey (2025EM1300232) for BITS Pilani Digital MSc Trimester 2 Apex Project Submission</p>',
     unsafe_allow_html=True,
 )
